@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heroes of the Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- DRAFT SCREEN -->
+  <div id="draft-screen">
+    <h1>Heroes of the Board</h1>
+    <div id="draft-container">
+      <div id="draft-roster-panel">
+        <h2>Available Pieces</h2>
+        <div id="piece-roster"></div>
+      </div>
+      <div id="draft-teams-panel">
+        <div class="team-draft-section" id="player1-draft">
+          <h2>Player 1 Team</h2>
+          <div class="draft-points-display">Points: <span id="p1-points">0</span></div>
+          <div id="p1-team-list"></div>
+          <button class="ready-btn" id="p1-ready-btn" onclick="playerReady(1)">Ready</button>
+        </div>
+        <div class="team-draft-section" id="player2-draft">
+          <h2>Player 2 Team</h2>
+          <div class="draft-points-display">Points: <span id="p2-points">0</span></div>
+          <div id="p2-team-list"></div>
+          <button class="ready-btn" id="p2-ready-btn" onclick="playerReady(2)">Ready</button>
+        </div>
+      </div>
+    </div>
+    <div id="draft-status">Click a piece to add it to the currently drafting player's team. Player 1 drafts first.</div>
+  </div>
+
+  <!-- PLACEMENT SCREEN -->
+  <div id="placement-screen" style="display:none;">
+    <h2 id="placement-title">Player 1: Place your pieces</h2>
+    <p id="placement-instructions">Click a piece from your team, then click a valid square on the board to place it.</p>
+    <div id="placement-layout">
+      <div id="placement-team-panel">
+        <h3>Your Pieces</h3>
+        <div id="placement-piece-list"></div>
+      </div>
+      <div id="board-wrapper">
+        <canvas id="board-canvas" width="512" height="512"></canvas>
+      </div>
+    </div>
+    <button id="placement-done-btn" onclick="finishPlacement()" style="display:none;">Start Game</button>
+  </div>
+
+  <!-- GAME SCREEN -->
+  <div id="game-screen" style="display:none;">
+    <div id="game-layout">
+      <div id="left-panel">
+        <div id="turn-display">Player 1's Turn</div>
+        <div id="phase-display">Select a piece to move or attack</div>
+        <div id="p1-team-status">
+          <h3>Player 1</h3>
+          <div id="p1-pieces-status"></div>
+        </div>
+      </div>
+      <div id="board-wrapper-game">
+        <canvas id="game-canvas" width="512" height="512"></canvas>
+      </div>
+      <div id="right-panel">
+        <div id="p2-team-status">
+          <h3>Player 2</h3>
+          <div id="p2-pieces-status"></div>
+        </div>
+        <div id="piece-info-panel">
+          <h3>Selected Piece</h3>
+          <div id="piece-info-content">None selected</div>
+        </div>
+        <div id="action-log-panel">
+          <h3>Action Log</h3>
+          <div id="action-log"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WIN SCREEN -->
+  <div id="win-screen" style="display:none;">
+    <h1 id="win-message">Player 1 Wins!</h1>
+    <button onclick="location.reload()">Play Again</button>
+  </div>
+
+  <script src="pieces.js"></script>
+  <script src="sprites.js"></script>
+  <script src="draft.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

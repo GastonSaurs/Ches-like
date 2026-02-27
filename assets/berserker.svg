@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Left axe head -->
+  <rect x="0" y="12" width="12" height="22" fill="#b0b8cc"/>
+  <rect x="0" y="12" width="12" height="8" fill="#d0d8e8"/>
+  <rect x="0" y="30" width="12" height="4" fill="#d0d8e8"/>
+  <rect x="10" y="18" width="8" height="4" fill="#6a4020"/>
+  <!-- Right axe head -->
+  <rect x="52" y="12" width="12" height="22" fill="#b0b8cc"/>
+  <rect x="52" y="12" width="12" height="8" fill="#d0d8e8"/>
+  <rect x="52" y="30" width="12" height="4" fill="#d0d8e8"/>
+  <rect x="46" y="18" width="8" height="4" fill="#6a4020"/>
+  <!-- Axe handles -->
+  <rect x="16" y="16" width="4" height="24" fill="#7a4820"/>
+  <rect x="44" y="16" width="4" height="24" fill="#7a4820"/>
+  <!-- Spiked helmet -->
+  <rect x="20" y="6" width="24" height="16" fill="#6a1808"/>
+  <rect x="22" y="8" width="20" height="12" fill="#8a2010"/>
+  <!-- Helmet horns -->
+  <rect x="14" y="0" width="6" height="12" fill="#c0a030"/>
+  <rect x="44" y="0" width="6" height="12" fill="#c0a030"/>
+  <rect x="16" y="0" width="2" height="16" fill="#e8c040"/>
+  <rect x="46" y="0" width="2" height="16" fill="#e8c040"/>
+  <!-- Face (fierce) -->
+  <rect x="22" y="10" width="20" height="10" fill="#f0b070"/>
+  <!-- Angry eyes (red glow) -->
+  <rect x="24" y="12" width="6" height="4" fill="#ff2000"/>
+  <rect x="34" y="12" width="6" height="4" fill="#ff2000"/>
+  <rect x="26" y="13" width="2" height="2" fill="#ff6040"/>
+  <rect x="36" y="13" width="2" height="2" fill="#ff6040"/>
+  <!-- Armor body (spiked shoulders) -->
+  <rect x="14" y="22" width="8" height="12" fill="#8a2010"/>
+  <rect x="42" y="22" width="8" height="12" fill="#8a2010"/>
+  <rect x="16" y="18" width="4" height="8" fill="#cc3020"/>
+  <rect x="44" y="18" width="4" height="8" fill="#cc3020"/>
+  <!-- Body -->
+  <rect x="18" y="22" width="28" height="24" fill="#7a1808"/>
+  <rect x="20" y="24" width="24" height="20" fill="#8a2010"/>
+  <!-- Gold belt -->
+  <rect x="18" y="42" width="28" height="4" fill="#c0a030"/>
+  <!-- Legs -->
+  <rect x="18" y="46" width="12" height="16" fill="#601008"/>
+  <rect x="34" y="46" width="12" height="16" fill="#601008"/>
+  <!-- Boot spikes -->
+  <rect x="18" y="58" width="12" height="4" fill="#403010"/>
+  <rect x="34" y="58" width="12" height="4" fill="#403010"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Staff (left side) -->
+  <rect x="8" y="18" width="4" height="42" fill="#8a5e28"/>
+  <rect x="9" y="20" width="2" height="38" fill="#a87038"/>
+  <!-- Orb at top of staff -->
+  <rect x="2" y="6" width="16" height="16" fill="#6010b0"/>
+  <rect x="4" y="8" width="12" height="12" fill="#8020d0"/>
+  <rect x="6" y="10" width="8" height="8" fill="#a030e8"/>
+  <rect x="6" y="10" width="4" height="4" fill="#c060ff"/>
+  <!-- Orb glow lines -->
+  <rect x="2" y="13" width="16" height="2" fill="#c060ff"/>
+  <rect x="9" y="6" width="2" height="16" fill="#c060ff"/>
+  <!-- Pointed hat -->
+  <rect x="30" y="0" width="6" height="4" fill="#4a1080"/>
+  <rect x="28" y="4" width="10" height="4" fill="#5a1898"/>
+  <rect x="26" y="8" width="14" height="4" fill="#6a20a8"/>
+  <rect x="22" y="12" width="22" height="4" fill="#7a28b8"/>
+  <!-- Hat brim -->
+  <rect x="16" y="16" width="34" height="6" fill="#9038c8"/>
+  <rect x="14" y="18" width="38" height="4" fill="#a040d8"/>
+  <!-- Face -->
+  <rect x="20" y="22" width="26" height="14" fill="#f0b880"/>
+  <!-- Eyes (glowing purple) -->
+  <rect x="22" y="26" width="7" height="5" fill="#8020c0"/>
+  <rect x="35" y="26" width="7" height="5" fill="#8020c0"/>
+  <rect x="24" y="27" width="3" height="3" fill="#c060ff"/>
+  <rect x="37" y="27" width="3" height="3" fill="#c060ff"/>
+  <!-- Beard -->
+  <rect x="20" y="34" width="26" height="8" fill="#e0e0f0"/>
+  <rect x="22" y="36" width="22" height="6" fill="#f0f0ff"/>
+  <!-- Robes (wide) -->
+  <rect x="14" y="36" width="38" height="24" fill="#5010a0"/>
+  <rect x="16" y="38" width="34" height="20" fill="#6018b0"/>
+  <!-- Robe highlights -->
+  <rect x="16" y="38" width="4" height="20" fill="#7020c0"/>
+  <!-- Gold trim -->
+  <rect x="14" y="36" width="38" height="4" fill="#e8c040"/>
+  <rect x="14" y="56" width="38" height="4" fill="#e8c040"/>
+  <!-- Stars on robe -->
+  <rect x="28" y="44" width="4" height="4" fill="#e8c040"/>
+  <rect x="36" y="42" width="2" height="6" fill="#e8c040"/>
+  <rect x="33" y="45" width="6" height="2" fill="#e8c040"/>
+  <rect x="44" y="50" width="4" height="4" fill="#e8c040"/>
+</svg>

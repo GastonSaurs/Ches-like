@@ -1,0 +1,399 @@
+/* =====================================================================
+   HEROES OF THE BOARD - Stylesheet
+   ===================================================================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #1a1a2e;
+  color: #eee;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #f0c040;
+  text-shadow: 0 0 20px rgba(240,192,64,0.5);
+  padding: 20px 0 10px;
+  letter-spacing: 2px;
+}
+
+h2 { color: #c8a84b; margin-bottom: 8px; }
+h3 { color: #aaa; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+
+/* =====================================================================
+   DRAFT SCREEN
+   ===================================================================== */
+
+#draft-screen {
+  width: 100%;
+  max-width: 1200px;
+  padding: 10px 20px 30px;
+}
+
+#draft-container {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+#draft-roster-panel {
+  flex: 1.5;
+  background: #16213e;
+  border-radius: 8px;
+  padding: 15px;
+  border: 1px solid #334;
+}
+
+#piece-roster {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.piece-card {
+  background: #0f3460;
+  border: 1px solid #445;
+  border-radius: 6px;
+  padding: 10px;
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: center;
+}
+.piece-card:hover {
+  border-color: #f0c040;
+  background: #1a4a80;
+  transform: translateY(-2px);
+}
+.piece-card-symbol { display: flex; justify-content: center; margin-bottom: 4px; }
+.card-sprite { width: 56px; height: 56px; image-rendering: pixelated; }
+.piece-card-name   { font-weight: bold; color: #f0c040; font-size: 0.95rem; }
+.piece-card-cost   { color: #e74c3c; font-weight: bold; font-size: 0.85rem; }
+.piece-card-stats  { color: #aaa; font-size: 0.8rem; margin-top: 2px; }
+.piece-card-range  { color: #7ec; font-size: 0.75rem; }
+.piece-card-desc   { color: #888; font-size: 0.75rem; margin-top: 4px; line-height: 1.3; }
+
+#draft-teams-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.team-draft-section {
+  background: #16213e;
+  border-radius: 8px;
+  padding: 15px;
+  border: 1px solid #334;
+}
+
+.draft-points-display {
+  font-size: 1.1rem;
+  color: #4caf50;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.draft-team-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px;
+  background: #0f3460;
+  border-radius: 4px;
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}
+.draft-team-row span { flex: 1; }
+.team-row-sprite { width: 28px; height: 28px; image-rendering: pixelated; flex-shrink: 0; }
+.draft-cost-badge {
+  background: #e74c3c;
+  padding: 2px 6px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+.remove-btn {
+  background: none;
+  border: 1px solid #555;
+  color: #f55;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.8rem;
+}
+.remove-btn:hover { background: #411; }
+
+.ready-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background 0.15s;
+}
+.ready-btn:hover:not(:disabled) { background: #2ecc71; }
+.ready-btn:disabled { background: #1a5e36; color: #aaa; cursor: not-allowed; }
+
+#draft-status {
+  text-align: center;
+  margin-top: 15px;
+  color: #aaa;
+  font-style: italic;
+  min-height: 24px;
+}
+
+/* =====================================================================
+   PLACEMENT SCREEN
+   ===================================================================== */
+
+#placement-screen {
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  gap: 15px;
+  width: 100%;
+}
+
+#placement-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+#placement-team-panel {
+  background: #16213e;
+  border-radius: 8px;
+  padding: 15px;
+  min-width: 160px;
+  border: 1px solid #334;
+}
+
+.placement-piece-item {
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  background: #0f3460;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.1s;
+  font-size: 0.95rem;
+}
+.placement-piece-item:hover:not(.placed) { border-color: #f0c040; }
+.placement-piece-item.selected { border-color: #4caf50; background: #1a5e36; }
+.placement-piece-item.placed { opacity: 0.4; cursor: default; }
+
+#placement-instructions {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+#placement-done-btn {
+  padding: 12px 30px;
+  background: #f0c040;
+  color: #111;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+#placement-done-btn:hover { background: #f5d060; }
+
+canvas { border: 2px solid #445; border-radius: 4px; cursor: pointer; }
+
+/* =====================================================================
+   GAME SCREEN
+   ===================================================================== */
+
+#game-screen {
+  width: 100%;
+  max-width: 1100px;
+  padding: 15px;
+}
+
+#game-layout {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+#left-panel, #right-panel {
+  flex: 0 0 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#board-wrapper-game {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+#turn-display {
+  background: #0f3460;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #f0c040;
+  border: 1px solid #445;
+}
+
+#phase-display {
+  background: #16213e;
+  border-radius: 6px;
+  padding: 8px;
+  text-align: center;
+  font-size: 0.82rem;
+  color: #aaa;
+  border: 1px solid #334;
+  min-height: 40px;
+}
+
+.end-turn-btn {
+  width: 100%;
+  padding: 12px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background 0.15s;
+  margin-top: 4px;
+}
+.end-turn-btn:hover { background: #e85d4a; }
+
+/* Team status panels */
+#p1-team-status, #p2-team-status {
+  background: #16213e;
+  border-radius: 6px;
+  padding: 10px;
+  border: 1px solid #334;
+}
+
+.status-piece {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 6px;
+  background: #0f3460;
+  border-radius: 4px;
+  margin-bottom: 3px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  border: 1px solid transparent;
+  transition: border-color 0.1s;
+}
+.status-piece:hover { border-color: #f0c040; }
+.status-piece.exhausted { opacity: 0.5; }
+.status-piece > span:first-child { flex: 1; }
+.status-piece-icon { width: 24px; height: 24px; image-rendering: pixelated; flex-shrink: 0; }
+.status-hp-bar {
+  width: 40px;
+  height: 5px;
+  background: #333;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.status-hp-fill { height: 100%; border-radius: 3px; transition: width 0.3s; }
+.hp-text { font-size: 0.72rem; color: #aaa; min-width: 28px; text-align: right; }
+
+/* Piece info panel */
+#piece-info-panel {
+  background: #16213e;
+  border-radius: 6px;
+  padding: 10px;
+  border: 1px solid #334;
+}
+#piece-info-content {
+  font-size: 0.85rem;
+  color: #ccc;
+  line-height: 1.6;
+}
+.info-symbol { display: flex; justify-content: center; margin-bottom: 6px; }
+.info-sprite { width: 56px; height: 56px; image-rendering: pixelated; }
+
+/* Action log */
+#action-log-panel {
+  background: #16213e;
+  border-radius: 6px;
+  padding: 10px;
+  border: 1px solid #334;
+  max-height: 250px;
+  overflow: hidden;
+}
+#action-log {
+  max-height: 220px;
+  overflow-y: auto;
+}
+.log-entry {
+  font-size: 0.78rem;
+  color: #aaa;
+  padding: 2px 0;
+  border-bottom: 1px solid #222;
+  line-height: 1.4;
+}
+.log-entry:first-child { color: #ddd; }
+
+/* =====================================================================
+   WIN SCREEN
+   ===================================================================== */
+
+#win-screen {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  z-index: 100;
+}
+
+#win-message {
+  font-size: 3rem;
+  color: #f0c040;
+  text-shadow: 0 0 30px rgba(240,192,64,0.8);
+}
+
+#win-screen button {
+  padding: 14px 40px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+#win-screen button:hover { background: #2ecc71; }
+
+/* =====================================================================
+   SCROLLBAR STYLING
+   ===================================================================== */
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #111; }
+::-webkit-scrollbar-thumb { background: #444; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #666; }

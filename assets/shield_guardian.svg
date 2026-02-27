@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Giant tower shield (dominates left 2/3) -->
+  <rect x="2" y="4" width="38" height="56" fill="#1a3a7a"/>
+  <rect x="4" y="6" width="34" height="52" fill="#2255bb"/>
+  <rect x="6" y="8" width="30" height="48" fill="#2a66dd"/>
+  <!-- Shield boss (gold cross) -->
+  <rect x="17" y="24" width="8" height="20" fill="#e8c040"/>
+  <rect x="10" y="30" width="22" height="8" fill="#e8c040"/>
+  <rect x="19" y="26" width="4" height="16" fill="#f0d050"/>
+  <!-- Shield rim -->
+  <rect x="2" y="4" width="2" height="56" fill="#1a2a5a"/>
+  <rect x="38" y="4" width="2" height="56" fill="#1a2a5a"/>
+  <rect x="2" y="4" width="38" height="2" fill="#1a2a5a"/>
+  <rect x="2" y="58" width="38" height="2" fill="#1a2a5a"/>
+  <!-- Figure behind shield (right side) -->
+  <!-- Helmet -->
+  <rect x="42" y="6" width="18" height="12" fill="#8898b8"/>
+  <rect x="44" y="8" width="14" height="10" fill="#a0b0cc"/>
+  <!-- Face -->
+  <rect x="44" y="10" width="14" height="6" fill="#f0b880"/>
+  <!-- Eyes -->
+  <rect x="46" y="12" width="3" height="2" fill="#303050"/>
+  <rect x="53" y="12" width="3" height="2" fill="#303050"/>
+  <!-- Body armor -->
+  <rect x="40" y="18" width="22" height="26" fill="#7888a8"/>
+  <rect x="42" y="20" width="18" height="22" fill="#8898b8"/>
+  <!-- Legs -->
+  <rect x="40" y="44" width="9" height="18" fill="#6070a0"/>
+  <rect x="53" y="44" width="9" height="18" fill="#6070a0"/>
+  <!-- Boots -->
+  <rect x="40" y="56" width="9" height="6" fill="#303050"/>
+  <rect x="53" y="56" width="9" height="6" fill="#303050"/>
+</svg>

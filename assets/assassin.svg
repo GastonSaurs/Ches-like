@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Right curved blade (sickle shape via rects) -->
+  <rect x="46" y="8" width="8" height="6" fill="#a0b4cc"/>
+  <rect x="50" y="12" width="8" height="4" fill="#a0b4cc"/>
+  <rect x="52" y="14" width="6" height="20" fill="#b0c4dc"/>
+  <rect x="50" y="32" width="8" height="4" fill="#a0b4cc"/>
+  <rect x="46" y="34" width="8" height="4" fill="#9ab0c8"/>
+  <!-- Blade inner edge (hollow) -->
+  <rect x="52" y="16" width="2" height="16" fill="#d0e0f0"/>
+  <!-- Left blade (shorter) -->
+  <rect x="8" y="14" width="6" height="6" fill="#9ab0c8"/>
+  <rect x="6" y="18" width="6" height="20" fill="#a0b4cc"/>
+  <rect x="8" y="36" width="6" height="4" fill="#9ab0c8"/>
+  <!-- All-black hooded head -->
+  <rect x="18" y="4" width="28" height="20" fill="#06060e"/>
+  <rect x="20" y="6" width="24" height="16" fill="#0a0a16"/>
+  <!-- Face darkness -->
+  <rect x="22" y="8" width="20" height="14" fill="#080810"/>
+  <!-- Red slit eyes (menacing) -->
+  <rect x="23" y="12" width="7" height="4" fill="#cc0000"/>
+  <rect x="34" y="12" width="7" height="4" fill="#cc0000"/>
+  <rect x="25" y="13" width="3" height="2" fill="#ff2020"/>
+  <rect x="36" y="13" width="3" height="2" fill="#ff2020"/>
+  <!-- Slim black body -->
+  <rect x="16" y="22" width="32" height="32" fill="#08081a"/>
+  <rect x="18" y="24" width="28" height="28" fill="#0c0c1e"/>
+  <!-- Dark cloak sides -->
+  <rect x="10" y="26" width="8" height="26" fill="#06060e"/>
+  <rect x="46" y="26" width="8" height="26" fill="#06060e"/>
+  <!-- Harness/wrappings (dark purple subtle) -->
+  <rect x="20" y="32" width="24" height="3" fill="#1a0830"/>
+  <rect x="29" y="24" width="6" height="10" fill="#1a0830"/>
+  <rect x="20" y="38" width="10" height="2" fill="#1a0830"/>
+  <rect x="34" y="38" width="10" height="2" fill="#1a0830"/>
+  <!-- Legs (slim, dark) -->
+  <rect x="18" y="54" width="10" height="10" fill="#06060e"/>
+  <rect x="36" y="54" width="10" height="10" fill="#06060e"/>
+  <!-- Boot wrap details -->
+  <rect x="18" y="54" width="10" height="2" fill="#1a0830"/>
+  <rect x="36" y="54" width="10" height="2" fill="#1a0830"/>
+  <rect x="18" y="58" width="10" height="2" fill="#1a0830"/>
+  <rect x="36" y="58" width="10" height="2" fill="#1a0830"/>
+</svg>

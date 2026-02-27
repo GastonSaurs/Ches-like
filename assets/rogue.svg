@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Dagger (right, angled look via stacked rects) -->
+  <rect x="48" y="14" width="6" height="26" fill="#9ab0c8"/>
+  <rect x="49" y="16" width="4" height="22" fill="#c0d0e0"/>
+  <!-- Crossguard -->
+  <rect x="42" y="32" width="18" height="5" fill="#9ab0c8"/>
+  <!-- Handle -->
+  <rect x="49" y="37" width="4" height="10" fill="#4a3010"/>
+  <rect x="50" y="38" width="2" height="8" fill="#6a4820"/>
+  <!-- Pommel -->
+  <rect x="47" y="46" width="8" height="5" fill="#c0a030"/>
+  <!-- Hood (deep) -->
+  <rect x="16" y="2" width="32" height="22" fill="#0c0c18"/>
+  <rect x="18" y="4" width="28" height="18" fill="#121220"/>
+  <!-- Face in shadow -->
+  <rect x="20" y="8" width="24" height="14" fill="#0a0808"/>
+  <!-- Glowing amber eyes only visible element -->
+  <rect x="23" y="12" width="7" height="5" fill="#e07800"/>
+  <rect x="34" y="12" width="7" height="5" fill="#e07800"/>
+  <rect x="25" y="13" width="3" height="3" fill="#ffaa00"/>
+  <rect x="36" y="13" width="3" height="3" fill="#ffaa00"/>
+  <!-- Dark cloaked body -->
+  <rect x="12" y="22" width="40" height="32" fill="#0e0e1c"/>
+  <rect x="14" y="24" width="36" height="28" fill="#121220"/>
+  <!-- Cloak edges (slightly lighter) -->
+  <rect x="12" y="22" width="4" height="32" fill="#0c0c18"/>
+  <rect x="48" y="22" width="4" height="32" fill="#0c0c18"/>
+  <!-- Subtle harness/belt -->
+  <rect x="18" y="38" width="28" height="3" fill="#2a1a30"/>
+  <rect x="30" y="24" width="4" height="14" fill="#2a1a30"/>
+  <!-- Left arm / knife hidden in cloak -->
+  <rect x="8" y="28" width="8" height="20" fill="#0c0c18"/>
+  <!-- Second short blade (left) tip visible -->
+  <rect x="6" y="20" width="4" height="20" fill="#8090a8"/>
+  <rect x="5" y="18" width="6" height="4" fill="#a0b0c0"/>
+  <!-- Legs (dark) -->
+  <rect x="16" y="54" width="12" height="10" fill="#0c0c18"/>
+  <rect x="36" y="54" width="12" height="10" fill="#0c0c18"/>
+  <!-- Boot hints -->
+  <rect x="16" y="58" width="12" height="4" fill="#181828"/>
+  <rect x="36" y="58" width="12" height="4" fill="#181828"/>
+</svg>

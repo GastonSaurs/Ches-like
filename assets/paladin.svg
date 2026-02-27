@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Great sword (right, tall) -->
+  <rect x="50" y="2" width="8" height="44" fill="#c8d4e8"/>
+  <rect x="51" y="4" width="6" height="40" fill="#d8e4f0"/>
+  <!-- Crossguard -->
+  <rect x="42" y="16" width="22" height="6" fill="#c8d4e8"/>
+  <rect x="44" y="17" width="18" height="4" fill="#d8e4f0"/>
+  <!-- Sword handle -->
+  <rect x="51" y="46" width="6" height="10" fill="#8a6020"/>
+  <rect x="52" y="47" width="4" height="8" fill="#c09030"/>
+  <!-- Shield (left) -->
+  <rect x="2" y="14" width="18" height="26" fill="#c09010"/>
+  <rect x="4" y="16" width="14" height="22" fill="#e8c040"/>
+  <rect x="6" y="18" width="10" height="18" fill="#f0d050"/>
+  <!-- Cross on shield -->
+  <rect x="10" y="18" width="2" height="18" fill="#ffffff"/>
+  <rect x="4" y="25" width="14" height="2" fill="#ffffff"/>
+  <!-- Gold helmet (ornate with plume) -->
+  <rect x="18" y="2" width="30" height="16" fill="#c09010"/>
+  <rect x="20" y="4" width="26" height="12" fill="#d8a820"/>
+  <rect x="22" y="6" width="22" height="8" fill="#e8c040"/>
+  <!-- Visor -->
+  <rect x="22" y="8" width="22" height="6" fill="#9a7000"/>
+  <rect x="24" y="9" width="18" height="4" fill="#f0b860"/>
+  <!-- Plume -->
+  <rect x="28" y="0" width="10" height="6" fill="#ee2020"/>
+  <rect x="30" y="0" width="6" height="10" fill="#cc1010"/>
+  <!-- Gold plate armor (elaborate) -->
+  <rect x="14" y="18" width="36" height="28" fill="#c09010"/>
+  <rect x="16" y="20" width="32" height="24" fill="#d8a820"/>
+  <rect x="18" y="22" width="28" height="20" fill="#e8c040"/>
+  <!-- Armor detailing lines -->
+  <rect x="18" y="30" width="28" height="3" fill="#c09010"/>
+  <rect x="30" y="22" width="4" height="20" fill="#c09010"/>
+  <!-- Shoulder guards -->
+  <rect x="10" y="18" width="8" height="10" fill="#d8a820"/>
+  <rect x="46" y="18" width="8" height="10" fill="#d8a820"/>
+  <!-- Legs (gold armored) -->
+  <rect x="14" y="46" width="16" height="16" fill="#c09010"/>
+  <rect x="16" y="48" width="12" height="12" fill="#d8a820"/>
+  <rect x="34" y="46" width="16" height="16" fill="#c09010"/>
+  <rect x="36" y="48" width="12" height="12" fill="#d8a820"/>
+  <!-- Boot detail -->
+  <rect x="14" y="56" width="16" height="6" fill="#806010"/>
+  <rect x="34" y="56" width="16" height="6" fill="#806010"/>
+</svg>
